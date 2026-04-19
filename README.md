@@ -168,6 +168,10 @@ EDA helps uncover hidden patterns in financial data, enabling better decision-ma
 Feel free to fork this repo and improve the analysis or add machine learning models.
 
 ---
+## Dataset
+Download from here:
+https://drive.google.com/drive/folders/1dgJ_UdzySnne-9FrOxV7a7ZuMyOHEeps?usp=drive_link
+---
 
 ## ⭐ If you like this project
 
